@@ -3,7 +3,7 @@
 A minimal, editorial-style personal life OS workspace built with React, TypeScript, Vite, Tailwind CSS, and Firebase.
 
 ## Live Demo
-- **Production:** [my-journey-.vercel.app](https://my-journey-.vercel.app)
+- **Production:** [my-journey-.vercel.app](https://my-journey-dk.vercel.app)
 
 ## Features
 - **Editorial Login & Auth:** Clean login screen ("My Journey") powered by Firebase Google Sign-In, plus a Local Demo Mode fallback.
