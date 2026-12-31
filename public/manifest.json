@@ -1,0 +1,17 @@
+{
+  "name": "సంచిక — Sanchika",
+  "short_name": "సంచిక",
+  "description": "Personal journal, planning workspace, finances (₹), habits, vision, and portfolio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0c12",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
